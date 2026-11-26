@@ -144,6 +144,7 @@
 | [0965-unique-email-addresses](https://github.com/Tron-xR/LeetCode/tree/master/0965-unique-email-addresses) |
 | [0979-di-string-match](https://github.com/Tron-xR/LeetCode/tree/master/0979-di-string-match) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Tron-xR/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
+| [2243-check-if-all-as-appears-before-all-bs](https://github.com/Tron-xR/LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3194-find-words-containing-character](https://github.com/Tron-xR/LeetCode/tree/master/3194-find-words-containing-character) |
 | [3567-convert-date-to-binary](https://github.com/Tron-xR/LeetCode/tree/master/3567-convert-date-to-binary) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/Tron-xR/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
