@@ -6,7 +6,6 @@ public:
 
         vector<int> left(n, 1), right(n, 1);
 
-        // Step 1: Calculate left DP
         for (int i = 1; i < n; i++) {
             left[i] = 2;
 
@@ -17,7 +16,6 @@ public:
             }
         }
 
-        // Step 2: Calculate right DP
         for (int i = n - 2; i >= 0; i--) {
             right[i] = 2;
 
@@ -28,27 +26,21 @@ public:
             }
         }
 
-        // Step 3: Find maximum without modification
         int ans = 1;
 
         for (int i = 0; i < n; i++) {
             ans = max(ans, left[i]);
         }
 
-        // Step 4: Change first or last element
         ans = max(ans, right[1] + 1);
         ans = max(ans, left[n - 2] + 1);
 
-        // Step 5: Try changing every middle element
         for (int i = 1; i < n - 1; i++) {
 
-            // Option 1: Extend only left side
             ans = max(ans, left[i - 1] + 1);
 
-            // Option 2: Extend only right side
             ans = max(ans, right[i + 1] + 1);
 
-            // Option 3: Connect both sides
             long long sum = (long long)nums[i - 1] + nums[i + 1];
 
             if (sum % 2 == 0) {
