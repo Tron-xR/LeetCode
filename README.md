@@ -72,6 +72,7 @@
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Tron-xR/LeetCode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/Tron-xR/LeetCode/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Tron-xR/LeetCode/tree/master/4205-minimum-xor-path-in-a-grid) |
+| [4212-toggle-light-bulbs](https://github.com/Tron-xR/LeetCode/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tron-xR/LeetCode/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4378-nearest-available-drone](https://github.com/Tron-xR/LeetCode/tree/master/4378-nearest-available-drone) |
 | [4384-elevator-requests-i](https://github.com/Tron-xR/LeetCode/tree/master/4384-elevator-requests-i) |
@@ -94,6 +95,7 @@
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Tron-xR/LeetCode/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
 | [3799-unique-3-digit-even-numbers](https://github.com/Tron-xR/LeetCode/tree/master/3799-unique-3-digit-even-numbers) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/Tron-xR/LeetCode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
+| [4212-toggle-light-bulbs](https://github.com/Tron-xR/LeetCode/tree/master/4212-toggle-light-bulbs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -184,6 +186,7 @@
 | [3778-transform-array-by-parity](https://github.com/Tron-xR/LeetCode/tree/master/3778-transform-array-by-parity) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/Tron-xR/LeetCode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3859-maximum-product-of-two-digits](https://github.com/Tron-xR/LeetCode/tree/master/3859-maximum-product-of-two-digits) |
+| [4212-toggle-light-bulbs](https://github.com/Tron-xR/LeetCode/tree/master/4212-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -234,6 +237,7 @@
 | [2585-delete-greatest-value-in-each-row](https://github.com/Tron-xR/LeetCode/tree/master/2585-delete-greatest-value-in-each-row) |
 | [3311-ant-on-the-boundary](https://github.com/Tron-xR/LeetCode/tree/master/3311-ant-on-the-boundary) |
 | [3616-make-array-elements-equal-to-zero](https://github.com/Tron-xR/LeetCode/tree/master/3616-make-array-elements-equal-to-zero) |
+| [4212-toggle-light-bulbs](https://github.com/Tron-xR/LeetCode/tree/master/4212-toggle-light-bulbs) |
 | [4384-elevator-requests-i](https://github.com/Tron-xR/LeetCode/tree/master/4384-elevator-requests-i) |
 ## Dynamic Programming
 |  |
