@@ -158,6 +158,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Tron-xR/LeetCode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Tron-xR/LeetCode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tron-xR/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/Tron-xR/LeetCode/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Tron-xR/LeetCode/tree/master/2210-find-target-indices-after-sorting-array) |
@@ -324,4 +325,8 @@
 |  |
 | ------- |
 | [2292-counting-words-with-a-given-prefix](https://github.com/Tron-xR/LeetCode/tree/master/2292-counting-words-with-a-given-prefix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tron-xR/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
